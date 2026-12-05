@@ -16,11 +16,6 @@ pi:
   email: "ani.majumdar [at] princeton.edu"
 
 postdocs:
-  - name: "Apurva Badithela"
-    role: "Postdoctoral Researcher"
-    department: "Mechanical and Aerospace Engineering"
-    photo: "/assets/img/people/badithela_apurva.png"
-    website: "https://abadithela.github.io/"
   - name: "Ola Sho"
     role: "Postdoctoral Researcher"
     department: "Mechanical and Aerospace Engineering"
@@ -49,9 +44,6 @@ phd_students:
     department: "Computer Science"
     photo: "/assets/img/people/xu_yanbo.jpg"
     website: "https://www.yanboxu.com/"
-  - name: "Kechen Liu"
-    department: "Computer Science"
-    photo: "/assets/img/people/liu_kechen.png"    
   - name: "Hengkai Pan"
     department: "Electrical and Computer Engineering"
     photo: "/assets/img/people/pan_hengkai.jpg"
@@ -81,9 +73,11 @@ alumni:
     - { name: "Alec Farid",       website: "https://www.aalec.co/",             next: "Zoox" }
     - { name: "Vincent Pacelli",  website: "https://pacel.li/",                 next: "Postdoctoral Scholar, Georgia Tech" }
   postdoc:
+    - { name: "Apurva Badithela", website: "https://abadithela.github.io/",  next: "Google DeepMind" }
     - { name: "Anushri Dixit",    website: "https://www.anushridixit.com/",     next: "Assistant Professor, UCLA" }
     - { name: "Sushant Veer",     website: "https://sushantveer.github.io/",   next: "Senior Research Scientist, NVIDIA (Autonomous Vehicles)" }
   masters:
+    - { name: "Kechen Liu",                next: "PhD student, Princeton (CS)" }
     - { name: "Alexandra (Sasha) Bodrova", next: "PhD student, Princeton (MAE)" }
     - { name: "Divi Pachisia (Undergrad/Master's)", next: "Skydio" }
   undergrad:

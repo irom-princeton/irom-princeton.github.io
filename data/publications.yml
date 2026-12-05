@@ -12,6 +12,43 @@
 #                         Defaults to "conference".
 # ─────────────────────────────────────────────────────────────
 
+- id: action_expert
+  status: "Under Review"
+  type: preprint
+  title: "Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs"
+  thumbnail: "/assets/img/publications/action_expert.png"
+  authors: ["Asher James Hancock", "Boyi Li", "Yuxiao Chen", "Shuhan Tan", "Wenhao Ding", "Thomas Tian", "Yan Wang", "Boris Ivanovic", "Marco Pavone"]
+  venue: "Preprint"
+  year: 2026
+  links:
+    arxiv: "https://arxiv.org/abs/2611.05249"
+    project: "https://mot-vla-gradient-routing.github.io/"
+
+- id: epic_world_model
+  status: "Under Review"
+  type: preprint
+  title: "EpicWorldModel: Exploration-driven Planning with Latent World Models"
+  thumbnail: "/assets/img/publications/epic_world_model.png"
+  authors: ["Bowen Feng*", "Julian Ost*", "Zhiting Mei", "Anirudha Majumdar", "Felix Heide"]
+  venue: "Preprint"
+  year: 2026
+  notes: "* Equal contribution"
+  links:
+    arxiv: "https://arxiv.org/abs/2610.05996"
+    project: "https://princeton-computational-imaging.github.io/epic-world-model/"
+
+- id: libero_vpro
+  status: "Under Review"
+  type: preprint
+  title: "LIBERO-VPro: Benchmarking Closed-Loop Visual Robustness of Robotic Foundation Models"
+  thumbnail: "/assets/img/publications/libero_vpro.png"
+  authors: ["Huiqiong Li", "Zhiting Mei", "Anirudha Majumdar", "Jingjing Chen", "Yu-Gang Jiang", "Bin Zhu"]
+  venue: "Preprint"
+  year: 2026
+  links:
+    arxiv: "https://arxiv.org/abs/2609.24350"
+    project: "https://huiqiongli.github.io/LIBERO-VPro/"
+
 - id: robo_trust_bench
   title: "RoboTrustBench: Benchmarking the Trustworthiness of Video World Models for Robotic Manipulation"
   thumbnail: "/assets/img/publications/robo_trust_bench.png"
