@@ -62,6 +62,7 @@ undergrads:
   - { name: "Jade Sceats",   department: "Electrical and Computer Engineering",           photo: "/assets/img/people/sceats_jade.jpg" }
   - { name: "Julian Mendes", department: "Mechanical and Aerospace Engineering",          photo: "/assets/img/people/mendes_julian.jpg" }
   - { name: "Sarah Hu", department: "Mechanical and Aerospace Engineering",          photo: "/assets/img/people/hu_sarah.jpg" }
+  - { name: "Anany Kotawala", department: "Operations Research & Financial Engineering", photo: "/assets/img/people/kotawala_anany.jpg" }
 
 alumni:
   phd:
